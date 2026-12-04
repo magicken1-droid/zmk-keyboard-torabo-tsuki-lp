@@ -28,7 +28,7 @@
             , <&key_physical_attrs 100 100  200  200       0     0     0>
             , <&key_physical_attrs 100 100  300  213       0     0     0>
             , <&key_physical_attrs 100 100  400  225       0     0     0>
-            , <&key_physical_attrs 100 100  700  675       0     0     0>
+            , <&key_physical_attrs 1 1  700  675       0     0     0>
             , <&key_physical_attrs 100 100  850  240       0     0     0>
             , <&key_physical_attrs 100 100  950  225       0     0     0>
             , <&key_physical_attrs 100 100 1050  213       0     0     0>
@@ -43,8 +43,8 @@
             , <&key_physical_attrs 100 100  522  371    2000   525   470>
             , <&key_physical_attrs 100 100  828  371 (-2000)   925   470>
             , <&key_physical_attrs 100 100  930  350 (-1000)  1030   450>
-            , <&key_physical_attrs 100 100 1035  350       0     0     0>
-            , <&key_physical_attrs 100 100 1150  300       0     0     0>
+            , <&key_physical_attrs 1 1 1035  350       0     0     0>
+            , <&key_physical_attrs 1 1 1150  300       0     0     0>
             , <&key_physical_attrs 100 100 1250  325       0     0     0>
             , <&key_physical_attrs 100 100 1350  360       0     0     0>
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)

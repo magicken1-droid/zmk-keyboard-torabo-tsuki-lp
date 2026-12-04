@@ -9,16 +9,6 @@
 #endif
 
 / {
-    combos {
-        compatible = "zmk,combos";
-
-        bt_clear {
-            bindings = <&bt BT_CLR>;
-            key-positions = <28 29>;
-            layers = <2>;
-        };
-    };
-
     keymap {
         compatible = "zmk,keymap";
 
@@ -43,12 +33,12 @@
 &trans  &trans  &trans  &trans     &trans     &trans                  &trans  &trans     &trans     &trans  &trans  &trans
 &trans  &trans  &trans  &mkp RCLK  &mkp LCLK  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp RCLK  &trans  &trans  &trans
 &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
 #endif
-&trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans
             >;
         };
 
@@ -81,6 +71,24 @@
 #endif
             >;
         };
+
+#if defined(TORABO_TSUKI_LP_RIGHT)
+        // Macro bank for the right-central build; assign a layer key in Studio.
+        layer_4 {
+            bindings = <
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &dmac 0  &dmac 1  &dmac 2  &dmac 3  &dmac 4  &dmac 5  &dmac 6  &dmac 7  &dmac 8  &dmac 9  &trans
+                &trans  &dmac 10  &dmac 11  &dmac 12  &dmac 13  &dmac 14  &trans  &trans  &dmac 15  &dmac 16  &dmac 17  &dmac 18  &dmac 19  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+                &trans &trans &trans &trans &trans
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+                &trans
+#endif
+            >;
+        };
+#endif
     };
 };
 

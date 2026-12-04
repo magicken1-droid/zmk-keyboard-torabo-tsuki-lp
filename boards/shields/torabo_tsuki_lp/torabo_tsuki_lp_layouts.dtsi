@@ -28,7 +28,7 @@
             , <&key_physical_attrs 100 100  200  200       0     0     0>
             , <&key_physical_attrs 100 100  300  213       0     0     0>
             , <&key_physical_attrs 100 100  400  225       0     0     0>
-            , <&key_physical_attrs 100 100  500  240       0     0     0>
+            , <&key_physical_attrs 100 100  700  675       0     0     0>
             , <&key_physical_attrs 100 100  850  240       0     0     0>
             , <&key_physical_attrs 100 100  950  225       0     0     0>
             , <&key_physical_attrs 100 100 1050  213       0     0     0>
@@ -54,7 +54,7 @@
             , <&key_physical_attrs 100 100  800  675       0     0     0>
             , <&key_physical_attrs 100 100  700  675       0     0     0>
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
-            , <&key_physical_attrs 100 100  700  675       0     0     0>
+            , <&key_physical_attrs 100 100  500  240       0     0     0>
 #endif
             ;
     };

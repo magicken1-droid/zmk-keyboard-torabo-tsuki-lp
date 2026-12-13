@@ -93,19 +93,45 @@
 };
 
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+
+/* Layer 0: BASE - Scroll */
 &{/keymap/layer_0} {
     sensor-bindings = <&hires_dial_scroll 20 1>;
 };
 
+/* Layer 1: NUM/LAUNCHER - Cell Navigation */
 &{/keymap/layer_1} {
-    sensor-bindings = <&hires_dial_scroll 40 1>;
+    sensor-bindings = <&hires_dial_encoder DOWN UP>;
 };
 
+/* Layer 2: MAC_NAV - Zoom */
 &{/keymap/layer_2} {
-    sensor-bindings = <&hires_dial_scroll 20 1>;
+    sensor-bindings = <&hires_dial_encoder LG(EQUAL) LG(MINUS)>;
 };
 
+/* Layer 3: WIN_NAV - Zoom */
 &{/keymap/layer_3} {
-    sensor-bindings = <&hires_dial_scroll 40 1>;
+    sensor-bindings = <&hires_dial_encoder LC(EQUAL) LC(MINUS)>;
 };
+
+/* Layer 4: MAC_MACRO - Tab Navigation */
+&{/keymap/layer_4} {
+    sensor-bindings = <&hires_dial_encoder LC(TAB) LC(LS(TAB))>;
+};
+
+/* Layer 5: WIN_MACRO - Tab Navigation */
+&{/keymap/layer_5} {
+    sensor-bindings = <&hires_dial_encoder LC(TAB) LC(LS(TAB))>;
+};
+
+/* Layer 6: SYSTEM - Display Brightness */
+&{/keymap/layer_6} {
+    sensor-bindings = <&hires_dial_encoder C_BRI_UP C_BRI_DN>;
+};
+
+/* Layer 7: SCROLL - Audio Volume */
+&{/keymap/layer_7} {
+    sensor-bindings = <&hires_dial_encoder C_VOL_UP C_VOL_DN>;
+};
+
 #endif

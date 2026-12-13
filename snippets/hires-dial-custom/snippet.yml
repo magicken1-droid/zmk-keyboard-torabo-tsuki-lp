@@ -1,4 +1,3 @@
 name: hires-dial-custom
 append:
   EXTRA_DTC_OVERLAY_FILE: hires-dial-custom.overlay
-  EXTRA_CONF_FILE: hires-dial-custom.conf

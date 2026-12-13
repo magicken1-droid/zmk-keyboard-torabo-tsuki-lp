@@ -1,0 +1,16 @@
+#include <dt-bindings/zmk/keys.h>
+
+/* Layer 5: WIN_MACRO - Tab Navigation */
+&{/keymap/torabo_rl_1} {
+    sensor-bindings = <&hires_dial_encoder LC(TAB) LC(LS(TAB))>;
+};
+
+/* Layer 6: SYSTEM - Display Brightness */
+&{/keymap/torabo_rl_2} {
+    sensor-bindings = <&hires_dial_encoder C_BRI_UP C_BRI_DN>;
+};
+
+/* Layer 7: SCROLL - Audio Volume */
+&{/keymap/torabo_rl_3} {
+    sensor-bindings = <&hires_dial_encoder C_VOL_UP C_VOL_DN>;
+};

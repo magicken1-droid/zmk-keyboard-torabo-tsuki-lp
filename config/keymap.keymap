@@ -114,24 +114,11 @@
     sensor-bindings = <&hires_dial_encoder LC(EQUAL) LC(MINUS)>;
 };
 
+#if defined(TORABO_TSUKI_LP_RIGHT)
 /* Layer 4: MAC_MACRO - Tab Navigation */
 &{/keymap/layer_4} {
     sensor-bindings = <&hires_dial_encoder LC(TAB) LC(LS(TAB))>;
 };
-
-/* Layer 5: WIN_MACRO - Tab Navigation */
-&{/keymap/layer_5} {
-    sensor-bindings = <&hires_dial_encoder LC(TAB) LC(LS(TAB))>;
-};
-
-/* Layer 6: SYSTEM - Display Brightness */
-&{/keymap/layer_6} {
-    sensor-bindings = <&hires_dial_encoder C_BRI_UP C_BRI_DN>;
-};
-
-/* Layer 7: SCROLL - Audio Volume */
-&{/keymap/layer_7} {
-    sensor-bindings = <&hires_dial_encoder C_VOL_UP C_VOL_DN>;
-};
+#endif
 
 #endif
